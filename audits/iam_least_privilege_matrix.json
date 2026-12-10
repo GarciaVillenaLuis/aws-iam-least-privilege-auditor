@@ -1,5 +1,5 @@
 {
-  "last_scan_utc": "2026-12-10T07:31:18.773Z",
+  "last_scan_utc": "2026-12-10T07:31:39.426Z",
   "engine": "CIEM-Policy-Evaluator-v1.8",
   "accounts_scanned": 14,
   "identities_analyzed": 420,
@@ -7,7 +7,7 @@
     "overprivileged_roles_detected": 2,
     "wildcard_action_grants": 0,
     "mfa_enforcement_ratio": "100%",
-    "credential_hygiene_score": 98.4
+    "credential_hygiene_score": 97.9
   },
   "status": "ACTIVE_GOVERNANCE"
 }
