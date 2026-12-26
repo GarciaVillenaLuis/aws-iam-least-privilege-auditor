@@ -363,7 +363,8 @@ Examples:
         print(f"Overprivileged Roles:      {metrics.get('overprivileged_roles_detected')}")
         print(f"Wildcard Grants (*:*):     {metrics.get('wildcard_action_grants')}")
         print(f"Security Posture Ratio:    {metrics.get('security_posture_compliance_ratio', '100%')}")
-        print(f"Account Hygiene Score:     {metrics.get('account_hygiene_index', 98)}/100")
+        if 'account_hygiene_index' in metrics:
+            print(f"Account Hygiene Index (from input): {metrics['account_hygiene_index']}/100")
         print("==========================================================================")
         sys.exit(0)
 
