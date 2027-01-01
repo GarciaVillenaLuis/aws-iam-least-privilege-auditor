@@ -21,11 +21,11 @@ python3 iam_auditor.py --policy policy.json --remediate --fail-on-critical
 
 ## How it works
 
-- `iam_auditor.py` — standard-library analysis of policy JSON (no AWS SDK, no
+- `iam_auditor.py`: standard-library analysis of policy JSON (no AWS SDK, no
   credentials, no network). Samples include vulnerable and hardened policies;
   tests cover the detection rules.
 
-## Limitations — read before relying on it
+## Limitations: read before relying on it
 
 - **Offline document linter**: it does not connect to AWS, enumerate accounts
   or evaluate effective permissions across SCPs, boundaries and session policies.
@@ -33,7 +33,7 @@ python3 iam_auditor.py --policy policy.json --remediate --fail-on-critical
 
 ## Author
 
-**Luis García Villena** — Security Transformation Analyst at Accenture, focused on
+**Luis García Villena**, Security Transformation Analyst at Accenture, focused on
 cybersecurity GRC and transformation (ISO 27001, NIST CSF 2.0, DORA, IAM,
 third-party risk and cloud security). [LinkedIn](https://www.linkedin.com/in/luis-garcia-villena/)
 
